@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Wajih Naeim 👋
 
-<!--
-**wajihnaem-lgtm/wajihnaem-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Suez Canal University** (Faculty of Computers and Information), aspiring full-stack developer at the start of the journey.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C++, Java, JavaScript, HTML, CSS
+- **Tools:** Git, GitHub
+- **Database:** MySQL
+- **Concepts:** OOP, Data Structures, Algorithms
+- **Learning:** Cybersecurity basics
+
+## 🚀 Featured Projects
+
+| Project | What it is | Live | Code |
+|---|---|---|---|
+| **Pixel** | Arabic RTL web design studio website | [Live site](https://wajihnaem-lgtm.github.io/Pixel/) | [Repository](https://github.com/wajihnaem-lgtm/Pixel) |
+| **Noor Café** | Concept café website with menu, gallery and demo table booking | [Live site](https://wajihnaem-lgtm.github.io/noor-cafe/) | [Repository](https://github.com/wajihnaem-lgtm/noor-cafe) |
+| **Lupoo** | Dental supplies store built with Flask + SQLite | [Live demo](https://wajihnaem-lgtm.github.io/lupoo-dental-store/) | [Repository](https://github.com/wajihnaem-lgtm/lupoo-dental-store) |
+
+## 📫 Connect
+
+- LinkedIn: [Wajih Naeim](https://www.linkedin.com/in/wajih-agwa-954177384/)
